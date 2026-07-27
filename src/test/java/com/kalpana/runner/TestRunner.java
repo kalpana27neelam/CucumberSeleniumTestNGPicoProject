@@ -7,7 +7,7 @@ import org.testng.annotations.DataProvider;
 @CucumberOptions(
         features={"./src/test/resources/features"},
         glue={"com.kalpana.stepDefinitions","com.kalpana.hooks"},
-
+        tags="@twofielddatatable",
         dryRun = false,
         monochrome = true,
         plugin = {"pretty","html:target/cucumber-reports.html"}
